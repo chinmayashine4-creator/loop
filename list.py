@@ -1,0 +1,16 @@
+thislist = ["apple","banana","cherry","pineapple","kiwi"]
+print(thislist)
+print(thislist[0])
+print(thislist[1])
+print(thislist[2])
+print(thislist[3])
+print(thislist[4])
+thislist[2] = "blueberry"
+print(thislist)
+print(thislist[2])
+thislist.append("greenapple")
+print(thislist)
+thislist.remove("kiwi")
+print(thislist)
+thislist.pop(1)
+print(thislist)

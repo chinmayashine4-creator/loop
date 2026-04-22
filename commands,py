@@ -1,0 +1,5 @@
+It should start with a letter or the underscore character 
+It name cannot start with a number 
+It name can only contain alpha-numeric characters and underscore
+It names are case-senstive 
+It name cannot be any of the python keywords
